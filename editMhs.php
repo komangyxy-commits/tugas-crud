@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>Data User</h2>
+    <h2>Data Mahasiswa</h2>
     <?php
         require_once 'classes/Mahasiswa.php';
         $mahasiswa = new Mahasiswa;
